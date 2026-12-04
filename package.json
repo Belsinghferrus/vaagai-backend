@@ -1,0 +1,24 @@
+{
+  "name": "vaagai-backend",
+  "version": "1.0.0",
+  "description": "Vaagai Servicos - HR app",
+  "homepage": "https://github.com/Belsinghferrus/vaagai-backend#readme",
+  "bugs": {
+    "url": "https://github.com/Belsinghferrus/vaagai-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Belsinghferrus/vaagai-backend.git"
+  },
+  "license": "ISC",
+  "author": "Zylohub",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
